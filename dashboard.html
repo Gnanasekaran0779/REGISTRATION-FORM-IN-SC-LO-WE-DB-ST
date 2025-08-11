@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Dashboard</title>
+    <!-- Bootstrap CSS (v4 example) -->
+    <link
+      rel="stylesheet"
+      href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css"
+    />
+    <!-- Font Awesome for icons -->
+    <link
+      rel="stylesheet"
+      href="//netdna.bootstrapcdn.com/font-awesome/4.0.3/css/font-awesome.min.css"
+    />
+  </head>
+  <body>
+    <div class="container-fluid">
+      <div class="row">
+        <!-- Sidebar -->
+        <nav class="col-md-2 d-none d-md-block bg-light sidebar">
+          <div class="sidebar-sticky pt-3">
+            <ul class="nav flex-column">
+              <li class="nav-item">
+                <a class="nav-link active" href="#">Dashboard</a>
+              </li>
+              <li class="nav-item"><a class="nav-link" href="#">Users</a></li>
+              <li class="nav-item"><a class="nav-link" href="#">Reports</a></li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">Settings</a>
+              </li>
+            </ul>
+          </div>
+        </nav>
+        <!-- Main Content -->
+        <main role="main" class="col-md-9 ml-sm-auto col-lg-10 px-4">
+          <h1 class="mt-4">Dashboard</h1>
+          <div class="row">
+            <!-- Example Info Panels -->
+            <div class="col-sm-6 col-md-3">
+              <div class="card text-white bg-primary mb-3">
+                <div class="card-body">
+                  <div class="card-title">
+                    <i class="fa fa-users"></i> Users
+                  </div>
+                  <p class="card-text display-4">1,234</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-sm-6 col-md-3">
+              <div class="card text-white bg-success mb-3">
+                <div class="card-body">
+                  <div class="card-title">
+                    <i class="fa fa-dollar"></i> Sales
+                  </div>
+                  <p class="card-text display-4">$8,765</p>
+                </div>
+              </div>
+            </div>
+            <!-- Add more cards as needed -->
+          </div>
+          <!-- Additional sections like charts, tables... -->
+        </main>
+      </div>
+    </div>
+
+    <!-- Bootstrap JS (with dependencies) -->
+    <script src="https://code.jquery.com/jquery-3.2.1.slim.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.12.9/umd/popper.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/js/bootstrap.min.js"></script>
+  </body>
+</html>

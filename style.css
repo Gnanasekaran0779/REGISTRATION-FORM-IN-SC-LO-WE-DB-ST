@@ -1,0 +1,94 @@
+/* google font link  */
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+
+* {
+  margin: 0 auto;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+.error {
+  color: red;
+  font-size: 12px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Open Sans", sans-serif;
+}
+
+/* Center everything */
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background: #4a5b74;
+}
+
+/* Container for the form */
+form {
+  background: rgb(126, 74, 74);
+  padding: 30px 40px;
+  border-radius: 8px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 400px;
+}
+
+/* Headline */
+form h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* Labels and fields setup */
+label {
+  display: block;
+  margin-bottom: 5px;
+  font-size: 14px;
+  color: #333;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"] {
+  width: 100%;
+  padding: 10px 12px;
+  margin-bottom: 15px;
+  border: 1px solid rgb(122, 28, 28);
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+input:focus {
+  border-color: #32567e;
+  outline: none;
+}
+
+button:hover {
+  background-color: #3f5f37;
+}
+
+/* Base styling for the login button */
+.login {
+  background-color: #73754d; /* Primary color */
+  color: rgb(86, 95, 61);
+  padding: 12px 24px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+.btn-custom {
+  background-color: #28a745; /* Normal background color */
+  color: rgb(88, 76, 133); /* Text color */
+  border: none; /* Remove default border */
+  padding: 10px 20px;
+  font-size: 16px;
+  border-radius: 5px; /* Rounded corners */
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
